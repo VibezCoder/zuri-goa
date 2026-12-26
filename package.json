@@ -1,8 +1,0 @@
-{
-  "name": "zuri-white-sands-concept",
-  "private": true,
-  "version": "1.0.0",
-  "scripts": {
-    "start": "npx --yes serve public"
-  }
-}
