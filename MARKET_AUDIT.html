@@ -22,24 +22,75 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;v
 <h1>The Zuri White Sands, Goa: website audit</h1>
 <p><strong>Property:</strong> The Zuri White Sands, Goa Resort &amp; Casino, Varca Beach, South Goa</p>
 <p><strong>Pages checked:</strong> <a href="https://www.thezurihotels.com/beach-resorts-in-goa">hotel page</a>, <a href="https://www.thezurihotels.com/beach-resorts-in-goa/rooms-suites">rooms</a>, <a href="https://www.thezurihotels.com/beach-resorts-in-goa/casino">casino</a>, <a href="https://www.thezurihotels.com/beach-resorts-in-goa/gallery">gallery</a>, <a href="https://www.thezurihotels.com/footer/zuri_goa_e_brochure_2026.pdf">e-brochure</a></p>
-<p><strong>Date of checks:</strong> 26 December 2026</p>
-<p><strong>How we checked:</strong> an automated Chrome browser on one computer, at phone width (390 pixels, identifying itself as an Android phone) and desktop width (1440 pixels). This is not the same as a real phone on mobile data.</p>
+<p><strong>Date of checks:</strong> 26 December 2026 · <strong>Speed and page checks measured:</strong> 28 December 2026</p>
+<p><strong>How we checked:</strong> an automated Chrome browser on one computer, at phone width (390 pixels, identifying itself as an Android phone) and desktop width (1440 pixels), with an empty cache. This is not the same as a real phone on mobile data.</p>
+<p><strong>Method and raw data:</strong> <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/audit-methodology.md">audit methodology</a> · <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/zuri-goa.json">desktop JSON</a> · <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/zuri-goa-mobile.json">phone JSON</a></p>
 </header>
 <h2><span class="num">01</span>What you already have going for you</h2>
-<ul><li>A strong set of facts: 37 acres on Varca Beach, 154 rooms and 4 suites, a large meandering pool with direct beach access, a spa, beach weddings, meetings up to 450 guests and a casino.</li><li>A "Make a reservation" button that stays at the top of the screen on phone and desktop.</li><li>An aerial video of the property on the hotel page, and bright photos of the pool, lawns and beach.</li><li>Guest trust signals on the site: 4.5 out of 5 from 45 reviews, and Tripadvisor Travellers' Choice badges for 2020, 2021 and 2023.</li><li>WhatsApp chat, and a 2026 e-brochure with clear details about rooms and dining.</li></ul>
+<ul><li>A strong set of facts: 37 acres on Varca Beach, 154 rooms and 4 suites, a large meandering pool with direct beach access, a spa, beach weddings, meetings up to 450 guests and a casino.</li><li>A "Make a reservation" button that stays at the top of the screen on phone and desktop.</li><li>An aerial video of the property on the hotel page, and bright photos of the pool, lawns and beach.</li><li>Guest trust signals on the site: 4.5 out of 5 from 45 reviews, and Tripadvisor Travellers' Choice badges for 2020, 2021 and 2023.</li><li>WhatsApp chat, and a 2026 e-brochure with clear details about rooms and dining.</li><li>A light page file (76 KB unpacked), no sideways scrolling, and a fast first paint on desktop (0.6 seconds on 28 December).</li></ul>
 <h2><span class="num">02</span>What a guest sees today</h2>
 <p><strong>On a phone.</strong> The top of the hotel page shows the logo, the booking button, the hotel name, eleven section links in two columns and the video. A WhatsApp chat box then opens by itself over about the lower third of the screen. Further down come short blocks on rooms, dining and the spa, then a photo gallery.</p>
 <p><strong>On a desktop.</strong> The same content, with the video in a centred frame and the chat box in the bottom right corner.</p>
 <h2><span class="num">03</span>Problems we saw (26 December 2026)</h2>
 <table><thead><tr><th>Problem</th><th>How we saw it</th></tr></thead><tbody><tr><td>The chat box covers the page on a phone.</td><td>It opened without being tapped and was still there as we scrolled the hotel page. A guest has to close it to read what is under it.</td></tr><tr><td>The casino picture is not a believable roulette wheel.</td><td>The large picture on the casino page shows a pocket numbered 85. Roulette wheels stop at 36. A guest who plays will notice.</td></tr><tr><td>Room types are shown very small.</td><td>On the rooms page, each room type appears one at a time in a circle 180 pixels wide. The picture files are 180 by 180 pixels and have no text description for screen readers. The large picture at the top of the page shows a suite.</td></tr><tr><td>The hotel page does not name the restaurants.</td><td>The Dining block speaks of "signature restaurants and bars" and links onward. Sake, Waterfall Cafe, Tangerine, Fins &amp; Rambooze and Blue Lagoon are not named there.</td></tr><tr><td>The gallery is slow to show photos.</td><td>The page read "Loading... Please Wait" for about 19 to 26 seconds before photos appeared. We timed six fresh visits (three at phone width, three at desktop width) with an empty cache, on one computer and connection. The photos did appear every time.</td></tr></tbody></table>
-<h2><span class="num">04</span>What the concept does differently, and why</h2>
+<h2><span class="num">04</span>Speed and page weight, measured on 28 December 2026</h2>
+<p>One fresh visit per device in Chrome on one computer and connection, with an empty cache. Desktop window 1440 pixels wide; phone 390 pixels wide, identifying as an Android phone. This is a single lab measurement, not a real-phone or mobile-data test.</p>
+<table><thead><tr><th>Measure</th><th>Desktop</th><th>Phone</th></tr></thead><tbody>
+<tr><td>Amount downloaded</td><td>3,715 KB</td><td>3,997 KB</td></tr>
+<tr><td>Files requested</td><td>87</td><td>95</td></tr>
+<tr><td>First byte from the server (TTFB)</td><td>0.24 seconds</td><td>0.06 seconds</td></tr>
+<tr><td>First content on screen (FCP)</td><td>0.6 seconds</td><td>1.0 seconds</td></tr>
+<tr><td>Page ready (DOMContentLoaded)</td><td>0.4 seconds</td><td>1.2 seconds</td></tr>
+<tr><td>Everything loaded (load)</td><td>2.6 seconds</td><td>6.3 seconds</td></tr>
+<tr><td>Largest element shown (LCP)</td><td>1.9 seconds — the hero video</td><td>2.1 seconds — the same video</td></tr>
+<tr><td>Page movement while loading (CLS)</td><td>0 (Google's "good" limit is 0.10)</td><td>0</td></tr>
+<tr><td>Main-thread blocking (time past 50 ms per long task)</td><td>0.7 seconds across 10 tasks</td><td>0.9 seconds across 10 tasks</td></tr>
+<tr><td>Main page file, unpacked</td><td>76 KB</td><td>76 KB</td></tr>
+<tr><td>Sideways scrolling</td><td>None</td><td>None</td></tr>
+</tbody></table>
+<ul>
+<li><strong>What makes it heavy:</strong> pictures. The largest are an EV-charging image (284 KB), the slider banner (261 KB) and gallery photos of 196, 144, 144 and 143 KB. The hero video plays behind the fold. The page file itself is lean (about 18 KB compressed) and the page does not move while loading on either width.</li>
+<li><strong>Outside services:</strong> 12 on desktop and 15 on phone. The busiest are the image/video host (6 requests), Google Tag Manager, Google Analytics, Microsoft Clarity, Meta and DoubleClick.</li>
+<li><strong>Pictures:</strong> 39 on both widths. No picture is missing a description attribute, but 26 have an empty one, so a screen reader has nothing to say for them. None are set to load as you scroll, and 20 of 39 give no width and height.</li>
+<li><strong>Script errors:</strong> both widths reported two minified React errors (#418 and #423). They were not linked to anything a guest sees on 26 December.</li>
+</ul>
+<p>For comparison, the concept page on Render (26 December build) measured 919 KB in 16 requests on desktop (LCP 1.2 s, CLS 0) and 1,100 KB in 20 requests on phone (LCP 1.4 s, CLS 0). The concept is one page, not a full replacement, and was measured on a different day and host, so this is an illustration rather than a like-for-like speed claim.</p>
+<h2><span class="num">05</span>Search, accessibility and booking checks (28 December 2026)</h2>
+<table><thead><tr><th>Check</th><th>What we found</th></tr></thead><tbody>
+<tr><td>Search title</td><td>"Luxury Hotels &amp; Beach Resorts in Goa, India - Zuri White Sands" (62 characters) — at the long end for search results.</td></tr>
+<tr><td>Description under the search link</td><td>Present (144 characters), generic group wording ("Discover the true meaning of Zuri").</td></tr>
+<tr><td>Canonical address and social cards</td><td>Canonical address set to the official hotel page. Open Graph and Twitter tags are present, but the shared-title tag uses the group home-page title rather than the Goa hotel title.</td></tr>
+<tr><td>Indexing and phone display</td><td>Indexable ("index, follow"). Phone display set correctly (width follows the screen).</td></tr>
+<tr><td>Headings and structured data</td><td>One H1, in capitals: "BEST BEACH LUXURY RESORT IN GOA". Only 1 H2 and 2 H3 headings on the page. Two identical structured-data blocks (resort, web page, breadcrumb) are repeated.</td></tr>
+<tr><td>Pictures</td><td>39; 26 have no text description; none load on scroll; 20 give no width and height.</td></tr>
+<tr><td>Booking and contact path</td><td>The automated check found no booking-engine web address in the page and no booking-labelled link text; the visible "Make a reservation" button is script-driven. No phone or email links detected; one WhatsApp link. No booking flow or payment step was tested.</td></tr>
+</tbody></table>
+<h2><span class="num">06</span>Three comparable hotels</h2>
+<p>Chosen on 28 December 2026 for location and segment overlap. They are named for context only; we did not audit their websites and make no claim about their figures.</p>
+<table><thead><tr><th>Hotel</th><th>Where</th><th>Why it is comparable</th></tr></thead><tbody>
+<tr><td>Caravela Beach Resort</td><td>Varca</td><td>Same beach village; large leisure resort with golf, family and wedding mix.</td></tr>
+<tr><td>Club Mahindra Varca Beach Resort</td><td>Varca</td><td>Beachfront family resort drawing the same South Goa family market.</td></tr>
+<tr><td>Radisson Blu Resort Goa Cavelossim Beach</td><td>Cavelossim</td><td>Nearby upscale South Goa beach resort with leisure, dining and events.</td></tr>
+</tbody></table>
+<h2><span class="num">07</span>What the concept does differently, and why</h2>
 <p>The concept, "White till six", is a one-page design proposal. It is not a replacement for your whole website.</p>
 <ul><li><strong>One story: a single day.</strong> Scrolling moves a clock from 6 am to 2 am and the light changes with it. It puts the beach resort and the casino on one page without mixing them up.</li><li><strong>Rooms chosen by view.</strong> A guest picks garden, pool, lawns, living room or private bar, and sees a larger photo with one line of explanation.</li><li><strong>Venues named</strong>, each with a short line, and a plain written list at the end.</li><li><strong>No chat box that opens by itself.</strong> WhatsApp is a link in the written details.</li><li><strong>Casino stated plainly,</strong> with "Adults only. Please play responsibly." The wheel is a drawing and is captioned as one.</li><li><strong>Booking stays with you.</strong> The concept collects no guest data and sends guests to your own site.</li></ul>
 <p>Limits: the photos come from your site and brochure and many are small. The hours on the clock are a suggested day, and the page says so.</p>
-<h2><span class="num">05</span>First five fixes, in order</h2>
-<ol><li><strong>Stop the chat box opening by itself on phones.</strong> Keep the round WhatsApp button. This is usually a setting in the chat tool. (Your team or web vendor.)</li><li><strong>Change the casino picture.</strong> Use a real photo of your own floor, if your casino rules allow one, or a neutral detail with no wrong numbers. (Your team.)</li><li><strong>Name the restaurants and bars on the hotel page,</strong> one line each, using the wording already in your brochure, including which are seasonal. (Your team.)</li><li><strong>Publish larger room photos</strong> with a short description of each. (Your team to supply photos, web developer to widen the frames.)</li><li><strong>Speed up the gallery.</strong> First try it on a real phone on mobile data. If it is slow there too, ask your developer to load smaller previews, a few at a time. (Web developer.)</li></ol>
-<h2><span class="num">06</span>What we did not measure</h2>
-<ul><li>Visitor numbers, bookings, revenue, conversion or search rankings. We make no claim about any of them.</li><li>Speed on real phones, other browsers or other networks.</li><li>The booking engine after the reservation button.</li><li>Pages other than those linked above.</li><li>Accessibility as a whole.</li><li>For your developer: the browser console reported React errors 418 and 423 on the pages we opened. We could not link them to anything a guest sees.</li></ul>
+<h2><span class="num">08</span>First actions, scored by impact and effort</h2>
+<p>Impact (1–5) is the expected effect on discovery, conversion or trust. Effort (1–5) runs from a content edit the team can make today (1) to a vendor-led build (5). Score = Impact × (6 − Effort): 20–25 do first (next 30 days), 12–19 schedule (30–90 days), 11 or less later unless a dependency clears.</p>
+<table><thead><tr><th>Action</th><th>Impact</th><th>Effort</th><th>Score</th><th>Who</th></tr></thead><tbody>
+<tr><td>Stop the chat box opening by itself on phones. Keep the round WhatsApp button.</td><td>5</td><td>1</td><td>25 — do first</td><td>Your team or chat-tool vendor (usually a setting)</td></tr>
+<tr><td>Change the casino picture: use a real photo of your floor, if casino rules allow, or a neutral detail with no wrong numbers.</td><td>4</td><td>1</td><td>20 — do first</td><td>Your team</td></tr>
+<tr><td>Name the restaurants and bars on the hotel page, one line each, using the wording already in your brochure, including seasonal notes.</td><td>3</td><td>1</td><td>15 — schedule</td><td>Your team</td></tr>
+<tr><td>Publish larger room photos with a short written description and a text description for screen readers.</td><td>4</td><td>2</td><td>16 — schedule</td><td>Your team supplies photos; web developer widens the frames</td></tr>
+<tr><td>Speed up the gallery with smaller previews loaded a few at a time.</td><td>4</td><td>2</td><td>16 — schedule</td><td>Web developer</td></tr>
+<tr><td>Make the reservation button a direct, detectable booking link, and add tap-to-call and tap-to-email contact links.</td><td>4</td><td>2</td><td>16 — schedule</td><td>Web developer</td></tr>
+<tr><td>Add picture width/height and load-below-fold-only settings; fix the duplicated structured data and the thin heading structure (1 H2, 2 H3).</td><td>3</td><td>2</td><td>12 — schedule</td><td>Web developer</td></tr>
+<tr><td>Investigate the React 418/423 script errors.</td><td>2</td><td>3</td><td>6 — later</td><td>Web developer</td></tr>
+<tr><td>Sample twelve months of guest reviews for recurring themes and reply consistently.</td><td>3</td><td>3</td><td>9 — later</td><td>Your team</td></tr>
+</tbody></table>
+<h2><span class="num">09</span>What we did not measure</h2>
+<ul><li>Visitor numbers, bookings, revenue, conversion or search rankings. We make no claim about any of them.</li><li>Real phones, mobile data, Safari or Firefox. The 28 December speed figures are one lab measurement per device and were not repeated.</li><li>The booking engine after the reservation button.</li><li>Pages other than those linked above.</li><li>Accessibility as a whole.</li><li>For your developer: the browser console reported React errors 418 and 423 on the pages we opened. We could not link them to anything a guest sees.</li></ul>
 <p class="foot">Independent design proposal. Not the official website of The Zuri White Sands, Goa Resort &amp; Casino. Photographs and brand names belong to their owners.</p>
 </main>
 </body>

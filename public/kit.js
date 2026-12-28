@@ -4,7 +4,8 @@
    data-scrub   gets --p from 0 to 1 while it crosses the screen; data-scrub="pin" counts only its sticky travel
    data-drift   picture that moves inside its clipped frame; value = percent, data-axis="x" for sideways
    data-ink     section colour for the header: html[data-ink]
-   video[data-src]  plays only while visible */
+   video[data-src]  plays only while visible
+   video[data-poster]  poster image loads only as the video approaches the viewport */
 (function () {
   'use strict';
   var root = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -41,7 +42,9 @@
     var seen = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); seen.unobserve(x.target); } }); }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
     $$('[data-in]').forEach(function (n) { seen.observe(n); });
     var film = new IntersectionObserver(function (es) { es.forEach(function (x) {
-      var v = x.target; if (!x.isIntersecting) return v.pause();
+      var v = x.target;
+      if (!x.isIntersecting) return v.pause();
+      if (v.dataset.poster && v.getAttribute('poster') !== v.dataset.poster) v.poster = v.dataset.poster;
       if (calm.matches || (navigator.connection && navigator.connection.saveData)) return;
       if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p) p.catch(function () {});
     }); }, { rootMargin: '15% 25%' });
